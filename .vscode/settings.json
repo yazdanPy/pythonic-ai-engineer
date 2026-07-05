@@ -1,0 +1,59 @@
+{
+  // =============================================
+  // 1. تنظیمات عمومی ویرایشگر
+  // =============================================
+  "editor.formatOnSave": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.ruff": "explicit",
+    "source.organizeImports.ruff": "explicit"
+  },
+  "editor.rulers": [80],
+
+  // =============================================
+  // 2. تنظیمات اختصاصی برای فایل‌های پایتون
+  // =============================================
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit"
+    }
+  },
+
+  // =============================================
+  // 3. تنظیمات Pylance (موتور هوشمند تکمیل کد)
+  // =============================================
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.autoImportCompletions": true,
+  "python.analysis.diagnosticMode": "openFilesOnly",
+  "python.analysis.exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    "**/.venv",
+    "**/.git",
+    "**/.pytest_cache"
+  ],
+
+  // =============================================
+  // 4. تنظیمات Ruff (لینتر و فرمتر فوق‌سریع)
+  // =============================================
+  "ruff.lint.enable": true,
+  "ruff.format.enable": true,
+  "ruff.organizeImports": true,
+  "ruff.nativeServer": true,
+
+  // غیرفعال کردن لینترها و فرمترهای قدیمی برای جلوگیری از تداخل
+  "python.linting.enabled": false,
+  "python.linting.pylintEnabled": false,
+  "python.linting.flake8Enabled": false,
+  "python.formatting.provider": "none",
+
+  // =============================================
+  // 5. تنظیمات GitLens (تاریخچه گیت)
+  // =============================================
+  "gitlens.codeLens.enabled": true,
+  "gitlens.currentLine.enabled": true,
+  "gitlens.hovers.enabled": true,
+  "gitlens.views.showCurrentBranchOnTop": true
+}
